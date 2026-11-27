@@ -1,0 +1,11 @@
+- Visual novo em todo o app: letra Poppins, cartões arredondados e a barra lateral verde, que mostra ou recolhe os nomes.
+- Tela Hoje mais leve: o paciente da vez com alergia, problemas, remédios e o plano do último atendimento; a agenda do dia com os horários livres para encaixe; e "Precisa de você" só com o que é clínico.
+- O que é do consultório (lembretes, a receber, despesas, notas fiscais) fica numa linha da Hoje; "Ver tudo" abre a lista completa numa janela no centro.
+- O olho ao lado de "A receber hoje" esconde os valores em dinheiro da Hoje, e a escolha fica guardada.
+- Ficha do paciente num painel só: alergias, problemas, remédios, antecedentes, sinais vitais e últimos atendimentos à vista; o histórico, os gráficos da evolução e o cadastro abrem numa janela.
+- Formulários, como "Nova consulta", abrem numa janela no centro da tela.
+- Na escuta da consulta, barrinhas mostram que o app está ouvindo.
+- Durante a escuta, a tela do Mac não apaga e o app não bloqueia no meio do atendimento.
+- Textos em cinza mais escuros, mais fáceis de ler.
+- Os documentos não têm mais a caixa "Espaço para a assinatura digital"; o espaço para o carimbo no Adobe continua.
+- Em "Vincular familiar", as opções de parentesco ficaram uma embaixo da outra.

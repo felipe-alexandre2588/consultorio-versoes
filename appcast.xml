@@ -3,6 +3,32 @@
     <channel>
         <title>Consultorio</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Fri, 27 Nov 2026 12:05:56 -0300</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Visual novo em todo o app: letra Poppins, cartões arredondados e a barra lateral verde, que mostra ou recolhe os nomes.
+- Tela Hoje mais leve: o paciente da vez com alergia, problemas, remédios e o plano do último atendimento; a agenda do dia com os horários livres para encaixe; e "Precisa de você" só com o que é clínico.
+- O que é do consultório (lembretes, a receber, despesas, notas fiscais) fica numa linha da Hoje; "Ver tudo" abre a lista completa numa janela no centro.
+- O olho ao lado de "A receber hoje" esconde os valores em dinheiro da Hoje, e a escolha fica guardada.
+- Ficha do paciente num painel só: alergias, problemas, remédios, antecedentes, sinais vitais e últimos atendimentos à vista; o histórico, os gráficos da evolução e o cadastro abrem numa janela.
+- Formulários, como "Nova consulta", abrem numa janela no centro da tela.
+- Na escuta da consulta, barrinhas mostram que o app está ouvindo.
+- Durante a escuta, a tela do Mac não apaga e o app não bloqueia no meio do atendimento.
+- Textos em cinza mais escuros, mais fáceis de ler.
+- Os documentos não têm mais a caixa "Espaço para a assinatura digital"; o espaço para o carimbo no Adobe continua.
+- Em "Vincular familiar", as opções de parentesco ficaram uma embaixo da outra.
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio-1.2.0.zip" length="13684142" type="application/octet-stream" sparkle:edSignature="La2u6nuOggeM+jMMSApGuSikEXQj2ODhMdroFYy8S1cRpqt/4CwqFpv9gtKaohyKAtSWRLh0cYx9rkGTWYKVDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio6-5.delta" sparkle:deltaFrom="5" length="5250922" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Tn6Yr5UxGH4Gr5+RML9jzlWk9ytnkmCwMrGGVq+st2d1lrh/TBtGyb30jggHNXa2BP3dko514JZHorcodWBnAA=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio6-4.delta" sparkle:deltaFrom="4" length="6401322" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/9jNfO+Pshtf8fF8ryJdzOL+OMVxtqJZe9PnxxkfD6HCu/iV16hcW1LRALXiesxr1wF5ZAuVhUBgEhfyMZU9Ag=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio6-3.delta" sparkle:deltaFrom="3" length="6400726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+9TNLiIPwO05QCbCJ19fUYiGm3vm/Er70FpeEnGaF3gzM8qgTC+3WVzGzeo3FjpEe0zwfHvMCy2kpIme6sq6AQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio6-2.delta" sparkle:deltaFrom="2" length="6425854" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dZOXmyEXTCOyPy3qqpF7Q7kklhLlQ9ICIso8Tdontc4EXhsSqRp86fJfd4U6Ehmieaa8OpbgOqy7ll/WV4ztDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Fri, 16 Oct 2026 13:26:23 -0300</pubDate>
             <sparkle:version>5</sparkle:version>
@@ -38,21 +64,6 @@
             <sparkle:deltas>
                 <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio4-3.delta" sparkle:deltaFrom="3" length="6350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7xR3ms2lFhZBx8Ng2mwHe5MtUV8SkE9WkCnilrkoZlOw2EIwthS444TiZRGP7HwihSLtCc+GEMaDsK50+rAEAw=="/>
                 <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio4-2.delta" sparkle:deltaFrom="2" length="1110246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jYYyHqiHxf8yAqOrkhNqdsFwDXjJ+6JvK05aZy8TTByGQeXb/FCJEY3wBEwcEiCOOCzNZ+6eOvBFCrgeroFGAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.1</title>
-            <pubDate>Wed, 07 Oct 2026 20:28:49 -0300</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- A linha do tempo da ficha ficou mais limpa: cada atendimento é uma linha, e clicar na data abre o prontuário.
-- Agora há dois endereços em Ajustes → Profissional: o da receita (cabeçalho dos documentos) e o do atendimento (mensagens de confirmação).
-- A faixa "Modo de revisão" aparece inteira na ficha do paciente.
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio-0.1.1.zip" length="10748643" type="application/octet-stream" sparkle:edSignature="jTqmznwvV+9+JxMtRLNwtgE2dzApml58RUrFbGVju0JYdXzXzW954M0lNvwcLsL18A5uFCR1ENT4CLgXlJMLCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio3-2.delta" sparkle:deltaFrom="2" length="1110578" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Klxa426LFGvff7txBv/g+Q4rvcT/m8tO6+hkz2lP5tIv+6CgbArkQmUJh3AJssuTLJPTOLsCdut+/NZUMoxCAg=="/>
             </sparkle:deltas>
         </item>
     </channel>
