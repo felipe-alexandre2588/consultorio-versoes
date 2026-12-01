@@ -1,0 +1,6 @@
+- Receitas separadas por categoria: uso contínuo, psicotrópicos (até 3 por receita), benzodiazepínicos, agudos e antibióticos, cada grupo na sua folha.
+- Tela do atendimento com uma coluna de leitura ao lado; o Escriba fica num player dentro da janela, que pode ser expandido.
+- Na tela Hoje, o botão "Abrir ficha" ficou visível; o "Preparar o dia" saiu da Hoje.
+- O Escriba já preenche os sinais vitais (pressão, frequência, peso e altura) que foram ditos na consulta.
+- Na ficha, os botões "Ler tudo" e "Gerar de novo" não quebram mais letra por letra.
+- Em Ajustes → Documentos, escolha o seu certificado e-CPF A1 das Chaves do Mac e use "Testar assinatura" para assinar um PDF de teste, sem paciente, e conferir no validar.iti.gov.br.
