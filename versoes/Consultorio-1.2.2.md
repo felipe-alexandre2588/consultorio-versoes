@@ -1,0 +1,5 @@
+- Assinatura digital de dentro do app: com o seu certificado e-CPF A1 escolhido em Ajustes → Documentos, "Digital" passa a ser "Digital (certificado do Mac)" e o documento sai já assinado, no atendimento e no documento avulso, com o rodapé "Assinado digitalmente por seu nome - CRM (ICP-Brasil)".
+- Se o certificado faltar, vencer ou a senha for recusada, o documento fica aguardando assinatura, com o motivo, e dá para assinar no Adobe como antes.
+- Nos documentos aguardando assinatura, o botão "Assinar com certificado" assina os antigos e os que falharam, sem passar pelo Adobe.
+- Na tela Hoje, "Precisa de você" avisa 30 dias antes de o certificado vencer.
+- Em Ajustes → Documentos, "Nenhum" volta a assinar só pelo Adobe.
