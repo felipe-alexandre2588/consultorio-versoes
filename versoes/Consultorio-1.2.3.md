@@ -1,0 +1,2 @@
+- Documentos assinados pelo app ganham um selo no lugar do nome: caneta verde, seu nome, o CRM e "Assinado digitalmente · ICP-Brasil · confira em validar.iti.gov.br", com a data e a hora logo acima.
+- Se a assinatura não sair, o papel volta ao normal, sem selo.
