@@ -3,6 +3,24 @@
     <channel>
         <title>Consultorio</title>
         <item>
+            <title>1.2.4</title>
+            <pubDate>Thu, 03 Dec 2026 08:58:30 -0300</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- "Salvar PDF…" agora salva o documento assinado: é esse arquivo que o validar.iti.gov.br reconhece. Os documentos já emitidos também saem certos.
+- O Escriba fica num cartão fixo no alto da coluna da direita, sem cobrir o texto, com um botão para minimizar.
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio-1.2.4.zip" length="14252713" type="application/octet-stream" sparkle:edSignature="LsKur0KtJcXHXVEysUoG3oYFwcl71JyzPOt8XizV+VtHC80ylsMYusSwnf7WHsSo1q13xT/IapLB77fYVlTkDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio10-9.delta" sparkle:deltaFrom="9" length="2055662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zPY3SUpCBOfoTRImZGfvpNRK5lJShF1j81p9WnbNzsHf48uspL9kzMjbZngEfrwY7eigxDDBY//+YS01P9qsDw=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio10-8.delta" sparkle:deltaFrom="8" length="2109274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PPL9zSVLhJsVpbBITgSh8Y4Lf33ZkRhQ40bX/FolgR+WmZYOiHEMdJoEVFMq1AHQf3X1Vw/1prGO1jZsdjVtCQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio10-7.delta" sparkle:deltaFrom="7" length="2489750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="O2ceHZpjFmIn3447jXBgZ4sdzh4njJapQNxN1tgfMd52jRQYcJ74ekI9VwrsvI9tgN5mlNipYLtSZwLOvOCJCw=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio10-6.delta" sparkle:deltaFrom="6" length="3235218" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KYkitZvCKY1dZjyli0++aJKuiqXpCzXgVWLFslEVktpETAFaaGZc7+zlNT+s/OATcSMFPkw7TtzOclX7LDeeAw=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio10-5.delta" sparkle:deltaFrom="5" length="6210134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="17DscIG4CRB/OOMEatKgSUEQ9G84QRWjFgmmW237qXqsVW4LFwMyQRtcnIxGoUNSmt0gU2W8BjJo5vn/BBX3Dw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.3</title>
             <pubDate>Wed, 02 Dec 2026 13:14:05 -0300</pubDate>
             <sparkle:version>9</sparkle:version>
@@ -39,28 +57,6 @@
                 <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio8-5.delta" sparkle:deltaFrom="5" length="6054054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X1SFt62Jcgt8TuGEkkYgniDgkxUIeTOr40/pu+FGteEV5iajDaijHXzYf839H7E7q74cIJ2gNKmsUrAIFSFqAA=="/>
                 <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio8-4.delta" sparkle:deltaFrom="4" length="6865574" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7JQIWiiNUZv0FywWOWurv/EJtqMhi3MR4VroSD2C4W12QvTe674dGQwDdIB9g4c32K2SUCvo3sZLCIACvl3wBw=="/>
                 <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio8-3.delta" sparkle:deltaFrom="3" length="6866442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7Nj8Myuae7NR2jnZ280C3AmC6KfuJmoFZq1ZW1C9VR9pyx9BjEwgeVYMNMELof6095G/rEzPBSm2EonRp3rQDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.1</title>
-            <pubDate>Tue, 01 Dec 2026 15:39:29 -0300</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Receitas separadas por categoria: uso contínuo, psicotrópicos (até 3 por receita), benzodiazepínicos, agudos e antibióticos, cada grupo na sua folha.
-- Tela do atendimento com uma coluna de leitura ao lado; o Escriba fica num player dentro da janela, que pode ser expandido.
-- Na tela Hoje, o botão "Abrir ficha" ficou visível; o "Preparar o dia" saiu da Hoje.
-- O Escriba já preenche os sinais vitais (pressão, frequência, peso e altura) que foram ditos na consulta.
-- Na ficha, os botões "Ler tudo" e "Gerar de novo" não quebram mais letra por letra.
-- Em Ajustes → Documentos, escolha o seu certificado e-CPF A1 das Chaves do Mac e use "Testar assinatura" para assinar um PDF de teste, sem paciente, e conferir no validar.iti.gov.br.
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio-1.2.1.zip" length="14057204" type="application/octet-stream" sparkle:edSignature="NMWFaRqTbBcQz0+yjXN5R16k/YkEi5KnLA8C5G8nOrpIbFeSg4EeimwjY0LWbpNDam67BefrfhN3gqx3R4wZDQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio7-6.delta" sparkle:deltaFrom="6" length="2789490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xYEXCjYBdiHjo2WqOnsfOR/Gd7jI1E6CVtrKu73sRzoHBEKYzfw84CD2NL6bBCagSsS5gaO2kV2AQ7PejFk6CA=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio7-5.delta" sparkle:deltaFrom="5" length="5874126" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bR4OTJFTWQgI1EzoHUZQ7jiR60Mx62xuxnmsP6JGS1X3AzgaqnxiREq+3wp+99i+30ulYyMjTPbHNpeyeRRlBA=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio7-4.delta" sparkle:deltaFrom="4" length="6772142" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="c79k0CVcMiFg7tbsEfEwlFIB9nGWyjW6G4UVACCpxRp5FdjMixtFCXJ8AnJx09wrqOOYGNyU0oekHoh+AjM9DA=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio7-3.delta" sparkle:deltaFrom="3" length="6767946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UKBtmEJhift7BO48LL7fZKT/8ZR6UqOcpAnLQjEyDZJWnCckB4L0IwvaeDKo3HjfAR2I0kBLQuqPVkdlThWiCA=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio7-2.delta" sparkle:deltaFrom="2" length="6797502" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="M2KK+xDCrWTN4wIS8tiy4vdIAEj9qPupbx6NMwV6jgh4dp+bCaOKiobZdcsttb6H/ITbT86URceispNAlW3hDA=="/>
             </sparkle:deltas>
         </item>
     </channel>

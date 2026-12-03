@@ -1,0 +1,2 @@
+- "Salvar PDF…" agora salva o documento assinado: é esse arquivo que o validar.iti.gov.br reconhece. Os documentos já emitidos também saem certos.
+- O Escriba fica num cartão fixo no alto da coluna da direita, sem cobrir o texto, com um botão para minimizar.
