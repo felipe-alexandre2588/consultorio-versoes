@@ -3,6 +3,32 @@
     <channel>
         <title>Consultorio</title>
         <item>
+            <title>1.2.5</title>
+            <pubDate>Thu, 03 Dec 2026 18:49:47 -0300</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Caixa de documentos: prepare todos os documentos do paciente com calma e emita tudo junto, com uma assinatura só. Abre pela ficha ("Novo documento"), pela tela Documentos, pelo botão "Documentos" do atendimento ou com ⌘D.
+- No atendimento, a caixa abre por cima: a consulta e o Escriba continuam por baixo. "Finalizar" só finaliza; os documentos saem pela caixa.
+- Cada documento da caixa tem "Excluir"; "Descartar caixa" tira todos. A caixa fica guardada até você emitir.
+- O editor do documento ganhou a barra embaixo do papel: negrito, itálico, sublinhado, listas, título e zoom.
+- Os PDFs emitidos vão para uma pasta sua, por paciente e por dia (Ajustes → Documentos → Pasta dos documentos). "Enviar pelo WhatsApp" copia os PDFs e abre a conversa: cole com ⌘V.
+- Receita nova: digite o começo do remédio (substância ou marca, sem precisar de acento) e escolha na lista oficial da CMED, com cerca de 9.700 apresentações. Os que você já receitou vêm primeiro, com a posologia da última vez. Enter inclui, as setas escolhem e Esc limpa; remédio fora da lista entra como foi digitado.
+- Na receita, a via "Uso externo" (meia de compressão e afins) e, em cada remédio, a caixa "Incluir em uso".
+- Com o selo da assinatura digital, o endereço no pé do papel sai centralizado.
+- A lista "Todos" da tela Documentos abre bem mais rápido.
+- O Adobe saiu do app: para assinar fora, use "Salvar PDF para assinar" e arraste o PDF assinado de volta.
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio-1.2.5.zip" length="14627948" type="application/octet-stream" sparkle:edSignature="UUN73u1c0zV8IquhMnI12/kjlbZQGK6C6l2e5AX5QFU1Y0UI3hfB+Nm5U/FNYURFur1kTZG3dkxZ8TvcwDdIAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio11-10.delta" sparkle:deltaFrom="10" length="3302678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9Irb7ab/VZkugvVYeo+qFlD3YkJ2FK9dwFHI6HiIrNfw3QEW/Oeh387JuWNhoZmrpQUK0TEZcCAk3wdPzT+XAg=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio11-9.delta" sparkle:deltaFrom="9" length="3484514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mI5gYL8z2/CChfwtjgj1uXTlVKWR/AKhwe9qXkE86R7QHmiBFQDEqeuwY7I7emXkeCWco+0JqxHc4fce4hnRCQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio11-8.delta" sparkle:deltaFrom="8" length="3511306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NevO5XWLa/EF/t9lKNroRIv/2F6Vtrd3dngIu4INQ5pA1bVQhGSPHYqa2hCR8RNXXO+8OwvPwr5vvxuCiA4DCw=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio11-7.delta" sparkle:deltaFrom="7" length="3607666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JATf12HojRqeeo8Sv16zkJlCtXCPDq1CGSKyePjtH32LoKv1aG5QMWAd6pJhOBYrFhKT08X1BcxaKdxcxrHLCA=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio11-6.delta" sparkle:deltaFrom="6" length="4082190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZsZd1UOGtBYntvDaucm9inw15s9knAacLZU54MiZq/YzGVtC/vikTC4ChPuHezrlY43S8z0gxw6j4P6lqNMNDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.4</title>
             <pubDate>Thu, 03 Dec 2026 08:58:30 -0300</pubDate>
             <sparkle:version>10</sparkle:version>
@@ -36,27 +62,6 @@
                 <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio9-6.delta" sparkle:deltaFrom="6" length="3075518" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DYOi6zVMR0cZfN1LM/EKpEM4naxVmNZmfUa5ndqfbRqz4PCiGp68T/Dx8YIJMBJAle79/ruXrf0RPY57mBoaCw=="/>
                 <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio9-5.delta" sparkle:deltaFrom="5" length="6065970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jEu88K1CDqW6vzKZcxCqEj5BW3YQGvM2xemG6MPjwFW2/D3bqCo/cb06w7yWVn7aAwOhVHkTBooD87xVaQM4AA=="/>
                 <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio9-4.delta" sparkle:deltaFrom="4" length="6869846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ieYaSTo6jP9U5Jq4Deat9pTZ48tf8kSVPnpK5KaoHeKAhDPmVKRAu+onG+ec3Dag4MNmMGs1sH948FKJmRhwAQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.2</title>
-            <pubDate>Wed, 02 Dec 2026 12:38:51 -0300</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Assinatura digital de dentro do app: com o seu certificado e-CPF A1 escolhido em Ajustes → Documentos, "Digital" passa a ser "Digital (certificado do Mac)" e o documento sai já assinado, no atendimento e no documento avulso, com o rodapé "Assinado digitalmente por seu nome - CRM (ICP-Brasil)".
-- Se o certificado faltar, vencer ou a senha for recusada, o documento fica aguardando assinatura, com o motivo, e dá para assinar no Adobe como antes.
-- Nos documentos aguardando assinatura, o botão "Assinar com certificado" assina os antigos e os que falharam, sem passar pelo Adobe.
-- Na tela Hoje, "Precisa de você" avisa 30 dias antes de o certificado vencer.
-- Em Ajustes → Documentos, "Nenhum" volta a assinar só pelo Adobe.
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio-1.2.2.zip" length="14163969" type="application/octet-stream" sparkle:edSignature="egQoTR9w20iXdWjnEA8W91xLswokIxu5vjvjxebO9Z8guKVcukdkg4KI11M+BIgFp0ptw3NvAItqEzVnikRsCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio8-7.delta" sparkle:deltaFrom="7" length="2130982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PWJWiMTSQ/ZsPlR94FyIIvdscz7qxCj+jnMuZM1n5kbbyJAOvCCLsVOZt7afG90OvVyZop1FuYpKKSunNWZpDQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio8-6.delta" sparkle:deltaFrom="6" length="3057218" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Epcf4LUwgez1pDWqN81e4Tg+BftIpH0bv9cCOt8cN3b6deS3ZGAMtKB4E1NBApWacTfxnXO1Inqrwwpe92ZNBQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio8-5.delta" sparkle:deltaFrom="5" length="6054054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X1SFt62Jcgt8TuGEkkYgniDgkxUIeTOr40/pu+FGteEV5iajDaijHXzYf839H7E7q74cIJ2gNKmsUrAIFSFqAA=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio8-4.delta" sparkle:deltaFrom="4" length="6865574" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7JQIWiiNUZv0FywWOWurv/EJtqMhi3MR4VroSD2C4W12QvTe674dGQwDdIB9g4c32K2SUCvo3sZLCIACvl3wBw=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio8-3.delta" sparkle:deltaFrom="3" length="6866442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7Nj8Myuae7NR2jnZ280C3AmC6KfuJmoFZq1ZW1C9VR9pyx9BjEwgeVYMNMELof6095G/rEzPBSm2EonRp3rQDA=="/>
             </sparkle:deltas>
         </item>
     </channel>

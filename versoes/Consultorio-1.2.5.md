@@ -1,0 +1,10 @@
+- Caixa de documentos: prepare todos os documentos do paciente com calma e emita tudo junto, com uma assinatura só. Abre pela ficha ("Novo documento"), pela tela Documentos, pelo botão "Documentos" do atendimento ou com ⌘D.
+- No atendimento, a caixa abre por cima: a consulta e o Escriba continuam por baixo. "Finalizar" só finaliza; os documentos saem pela caixa.
+- Cada documento da caixa tem "Excluir"; "Descartar caixa" tira todos. A caixa fica guardada até você emitir.
+- O editor do documento ganhou a barra embaixo do papel: negrito, itálico, sublinhado, listas, título e zoom.
+- Os PDFs emitidos vão para uma pasta sua, por paciente e por dia (Ajustes → Documentos → Pasta dos documentos). "Enviar pelo WhatsApp" copia os PDFs e abre a conversa: cole com ⌘V.
+- Receita nova: digite o começo do remédio (substância ou marca, sem precisar de acento) e escolha na lista oficial da CMED, com cerca de 9.700 apresentações. Os que você já receitou vêm primeiro, com a posologia da última vez. Enter inclui, as setas escolhem e Esc limpa; remédio fora da lista entra como foi digitado.
+- Na receita, a via "Uso externo" (meia de compressão e afins) e, em cada remédio, a caixa "Incluir em uso".
+- Com o selo da assinatura digital, o endereço no pé do papel sai centralizado.
+- A lista "Todos" da tela Documentos abre bem mais rápido.
+- O Adobe saiu do app: para assinar fora, use "Salvar PDF para assinar" e arraste o PDF assinado de volta.
