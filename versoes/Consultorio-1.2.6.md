@@ -1,0 +1,7 @@
+- Conversa com a IA nas Orientações: a resposta aparece aos poucos, com "Pensando…" ou "Pesquisando…", e o botão "Parar" interrompe. Depois de um erro, "Tentar de novo" repete o pedido.
+- A proposta da IA marca só as palavras que mudam (verde entra, riscado sai). "Aplicar" mantém o texto onde estava, e ⌘Z desfaz.
+- Pedidos com um clique: "Encurtar", "Mais simples", "Revisar português" e "Mais acolhedor". Com um trecho selecionado, valem só para ele.
+- A resposta da IA aparece com negrito e listas, o campo de mensagem cresce até 5 linhas e a conversa pode ser escondida ("Esconder conversa") para o texto ficar mais largo.
+- Fontes da IA agrupadas por site, com até 3 à vista e "ver todas".
+- O editor das Orientações mostra o "Resumo dos remédios" e o retorno no fim do texto, como saem no papel: clique no quadro para editar. No rodapé, "1 folha" ou "2 folhas".
+- Na barra do editor: sublinhado, lista numerada, desfazer e refazer.
