@@ -1,0 +1,1 @@
+- O app agora se chama Práxis e tem ícone novo. É o mesmo app: seus dados, a senha e os backups continuam iguais.
