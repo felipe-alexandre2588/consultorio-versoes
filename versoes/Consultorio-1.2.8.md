@@ -1,0 +1,6 @@
+- Orientações da consulta de cara nova, como uma folha de papel: o que você vê na tela é o que sai impresso, com o cabeçalho, o quadro de remédios, a assinatura e o retorno no lugar. Quando o texto passa de uma folha, aparece a linha "Folha 2". A "Prévia" não é mais necessária.
+- Escreva como no Notas: "- " no começo da linha vira lista, "1. " vira lista numerada e "# " vira título do problema. "Aa" tem os estilos, inclusive a caixa de alerta.
+- Selecione um trecho e use a barrinha escura: negrito, itálico, destaque e a IA ("Encurtar", "Mais simples", "Mais acolhedor", "Revisar" ou "Pedir outra coisa…"). A mudança da IA aparece marcada no texto, com "Manter" ou "Desfazer".
+- "Escrever aqui com IA" pelo "/" ou ⌘J, e "Perguntar à IA" no topo para tirar dúvidas, com fontes.
+- Trechos prontos: guarde textos que você usa sempre ("Salvar como trecho" na barrinha) e insira digitando "/" ou pelo botão "Trechos /". "Organizar" renomeia, edita e apaga.
+- Para quem é o texto: "Para os pais", "Para idoso" ou "Para adulto", escolhido pela idade e trocável no topo. A IA escreve no jeito certo, e para o idoso a letra fica maior na tela e no papel.
