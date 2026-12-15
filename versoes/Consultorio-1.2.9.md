@@ -1,0 +1,4 @@
+- Escriba de cara nova: a setinha da barra verde abre um painel largo ao lado da folha, com o rascunho do SOAP e a transcrição em abas. A folha continua à vista enquanto você escreve.
+- O rascunho vem em cartões, um por seção: o que falta na folha aparece em destaque com "Usar", e "Usar o que falta" leva tudo de uma vez sem mexer no que você escreveu. O "…" de cada cartão mostra a proposta inteira, "Acrescentar" e "Substituir".
+- Os sinais vitais citados na conversa aparecem numa faixa compacta, comparados com o que você digitou, e "Usar nos campos" preenche só os campos vazios.
+- No "…" da barra: "Pausar só a escuta" (o cronômetro continua), "Parar a escuta" e "Apagar a transcrição".

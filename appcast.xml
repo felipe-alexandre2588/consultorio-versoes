@@ -3,6 +3,26 @@
     <channel>
         <title>Consultorio</title>
         <item>
+            <title>1.2.9</title>
+            <pubDate>Tue, 15 Dec 2026 09:06:54 -0300</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.2.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Escriba de cara nova: a setinha da barra verde abre um painel largo ao lado da folha, com o rascunho do SOAP e a transcrição em abas. A folha continua à vista enquanto você escreve.
+- O rascunho vem em cartões, um por seção: o que falta na folha aparece em destaque com "Usar", e "Usar o que falta" leva tudo de uma vez sem mexer no que você escreveu. O "…" de cada cartão mostra a proposta inteira, "Acrescentar" e "Substituir".
+- Os sinais vitais citados na conversa aparecem numa faixa compacta, comparados com o que você digitou, e "Usar nos campos" preenche só os campos vazios.
+- No "…" da barra: "Pausar só a escuta" (o cronômetro continua), "Parar a escuta" e "Apagar a transcrição".
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio-1.2.9.zip" length="15626635" type="application/octet-stream" sparkle:edSignature="o2+zZKGe7VLnMsLn5KBw7FVsf+2xfgheg9x1rnAfz4+cTWPs86S20OpCA1XccjXLOSq+RYzO6IV7Ls6+f9C6CA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio15-14.delta" sparkle:deltaFrom="14" length="2158622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6+TyMdInomdaB/rXA7/n3vEiZgWgjNDDTAPYoqBLaGd6/Jm4fTQjT79l4NB5Giyb2p787UAB3xjWeyvPzOS8Cw=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio15-13.delta" sparkle:deltaFrom="13" length="3052678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ilBfIko+ZGXtiOMyeLNpi5rjpTsZ7HE6m1sI8/W9DvI3qYD5/hj0Pyc6rm4papQvOGg8+5uYzkV2KeVQV5clCQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio15-12.delta" sparkle:deltaFrom="12" length="3516578" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Cue28GhG9pf5ica1TwBA627w6DbfWRM6Gzogngu+NmMcRonRjBoKuisZin4T/3wB/Me30+yDYUjI2DNc13icCw=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio15-11.delta" sparkle:deltaFrom="11" length="3730158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MsTaEy9fmM0mcfC0cXdKmsgsynJNPKRPfNNIRrb5IVh/RWIvlv30bPxXB6mOAxG1dt00WW/u2ox+zVj5HnK/DA=="/>
+                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio15-10.delta" sparkle:deltaFrom="10" length="4772094" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="h6rTBBnnDA+5dSdA8OuhDSGREOINa1FQ+s0dsDaKzOi4JIVDoCHwvsc9R/blYmtirDjzWKf16EIHmMkRM6H2AQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.8</title>
             <pubDate>Mon, 14 Dec 2026 16:13:28 -0300</pubDate>
             <sparkle:version>14</sparkle:version>
@@ -39,29 +59,6 @@
                 <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio13-10.delta" sparkle:deltaFrom="10" length="4151090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8DvqtbT+W6/oZkC6+p3+teXBB4k+SFNiyMBoNbg8N7yKCMo94o3kChjhN8yYeDnmLRc62sut1R6XjoEgbMiZDA=="/>
                 <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio13-9.delta" sparkle:deltaFrom="9" length="4320606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ljrIwCXxBZ5UjthA3t5ETkaFQoor1eBsaRLLPlvJPyliALsUkB5tv8ixtj4EcSHLSaZBO4mFpyNZyJSgoMrjBg=="/>
                 <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio13-8.delta" sparkle:deltaFrom="8" length="4352422" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AwtYkxE3o3bl06Zaui0obS5Ow63qwnJOS5Zs7Ls9zHGoJ0DW+O3+3BsvnKPi2MJGWondamztHCfiTG6nCloIBw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.6</title>
-            <pubDate>Tue, 08 Dec 2026 08:52:07 -0300</pubDate>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Conversa com a IA nas Orientações: a resposta aparece aos poucos, com "Pensando…" ou "Pesquisando…", e o botão "Parar" interrompe. Depois de um erro, "Tentar de novo" repete o pedido.
-- A proposta da IA marca só as palavras que mudam (verde entra, riscado sai). "Aplicar" mantém o texto onde estava, e ⌘Z desfaz.
-- Pedidos com um clique: "Encurtar", "Mais simples", "Revisar português" e "Mais acolhedor". Com um trecho selecionado, valem só para ele.
-- A resposta da IA aparece com negrito e listas, o campo de mensagem cresce até 5 linhas e a conversa pode ser escondida ("Esconder conversa") para o texto ficar mais largo.
-- Fontes da IA agrupadas por site, com até 3 à vista e "ver todas".
-- O editor das Orientações mostra o "Resumo dos remédios" e o retorno no fim do texto, como saem no papel: clique no quadro para editar. No rodapé, "1 folha" ou "2 folhas".
-- Na barra do editor: sublinhado, lista numerada, desfazer e refazer.
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio-1.2.6.zip" length="14924027" type="application/octet-stream" sparkle:edSignature="bsKlzMgzS1wMhNOQ+/0SprttpwSnBuy9KJFP2cSF8upO4fqy9nqHUk456nI7OTRl2uma/KcXNKQ4gxOj2tEYAg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio12-11.delta" sparkle:deltaFrom="11" length="2416290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aVRRg+V6Zia5b3bFqhrtaugXZMXms/U4fna3/U84Vksc3MlKqgMyS/NK+R7zjWER7f++j4vyqsjBBUrqrttGBQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio12-10.delta" sparkle:deltaFrom="10" length="3688210" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RpLbPzybFe535ZIw2j52+GzfcaAwmW4gexjVfMPf3MTGOqQaRZWOymbb446ruBCdtvDWdLiwHtffKOXRVpIhDg=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio12-9.delta" sparkle:deltaFrom="9" length="3853326" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6pGT1mW3ZwKQEkHZSz5IOUQT7w7jS2o1jIYbAACvSG6Aeq72Wq+4jN83vBTv3nIHBrSho3s0BbJW+r00e3vhDg=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio12-8.delta" sparkle:deltaFrom="8" length="3881558" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ESkkzIJiB4hyXYL+dIkQ5460Os7PNUcmhIWK6fNfpdHesqZKftD5OEkut0V7YOdBLmSr7797F0Sg79rx9uQyCA=="/>
-                <enclosure url="https://raw.githubusercontent.com/felipe-alexandre2588/consultorio-versoes/main/versoes/Consultorio12-7.delta" sparkle:deltaFrom="7" length="3976130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IUtAMCtuO+f9ZN9z9OgQomtgRwksei6dugq5mSKfGxM1A5W0d8jYZ+O58bc2Zx4COmmqmG11V4kzotv0kZemCw=="/>
             </sparkle:deltas>
         </item>
     </channel>
